@@ -5,7 +5,7 @@ let value=0;
 
 function add(){
     value++;
-    button.setAttribute.innerText(`${value}`)
+    button.innerText(`${value}`);
 }
 
 button.addEventListener('click',add)
