@@ -1,13 +1,12 @@
 .p{
-    color: blue,
-    font: arial
+    color: blue;
+    font-family: arial;
 }
 .h1{
-    font-size: 16px ,
-    text-align: center,
-    background-color: blue
+    font-size: 16px ;
+    text-align: center;
+    background-color: blue;
 }
 .window{
-    background-color: aliceblue
-
+    background-color: aliceblue;
 }
