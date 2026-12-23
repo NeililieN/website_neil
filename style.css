@@ -7,3 +7,10 @@ h1{
     text-align: center;
     background-color: blue;
 }
+body{
+    background-color: beige;
+}
+
+div.btn_wrapper{
+    text-align: center;
+}
